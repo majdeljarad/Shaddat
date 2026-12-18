@@ -1,0 +1,20 @@
+{
+  "name": "شدّات - Shaddat",
+  "short_name": "شدّات",
+  "description": "ألعاب الشدّة والشطرنج وطاولة الزهر أوفلاين وأونلاين",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0f1713",
+  "theme_color": "#0f1713",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='44' fill='%230f1713'/><rect x='14' y='14' width='164' height='164' rx='34' fill='none' stroke='%23d4b26a' stroke-width='5' opacity='0.7'/><path d='M96 42L144 96L96 150L48 96Z' fill='%23d4b26a'/><path d='M96 64L122 96L96 128L70 96Z' fill='%230f1713'/></svg>",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

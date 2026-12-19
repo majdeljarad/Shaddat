@@ -1,17 +1,17 @@
 {
   "name": "شدّات - Shaddat",
   "short_name": "شدّات",
-  "description": "ألعاب الشدّة والشطرنج وطاولة الزهر أوفلاين وأونلاين",
+  "description": "ألعاب الشدّة والشطرنج وطاولة الزهر وحاسبة النقاط — أوفلاين وأونلاين",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
   "dir": "rtl",
   "lang": "ar",
-  "background_color": "#0f1713",
-  "theme_color": "#0f1713",
+  "background_color": "#0B101E",
+  "theme_color": "#0B101E",
   "icons": [
     {
-      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='44' fill='%230f1713'/><rect x='14' y='14' width='164' height='164' rx='34' fill='none' stroke='%23d4b26a' stroke-width='5' opacity='0.7'/><path d='M96 42L144 96L96 150L48 96Z' fill='%23d4b26a'/><path d='M96 64L122 96L96 128L70 96Z' fill='%230f1713'/></svg>",
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192' fill='none'><rect width='192' height='192' rx='44' fill='%230B101E'/><rect x='13' y='13' width='166' height='166' rx='35' fill='%23111829' stroke='%23E6A94A' stroke-width='4'/><g transform='rotate(-14 68 106)'><rect x='44' y='66' width='52' height='72' rx='8' stroke='%23E6A94A' stroke-width='3.2'/><rect x='50' y='72' width='40' height='60' rx='5' stroke='%23E6A94A' stroke-width='1.6' opacity='0.82'/><path d='M55 77c2 0 3.5 1.5 3.5 3.5' stroke='%23E6A94A' stroke-width='1.6' stroke-linecap='round'/><path d='M55 127c2 0 3.5-1.5 3.5-3.5' stroke='%23E6A94A' stroke-width='1.6' stroke-linecap='round'/></g><g transform='rotate(14 124 106)'><rect x='96' y='66' width='52' height='72' rx='8' stroke='%23F2EADB' stroke-width='3.2'/><rect x='102' y='72' width='40' height='60' rx='5' stroke='%23F2EADB' stroke-width='1.6' opacity='0.82'/><path d='M137 77c-2 0-3.5 1.5-3.5 3.5' stroke='%23F2EADB' stroke-width='1.6' stroke-linecap='round'/><path d='M137 127c-2 0-3.5-1.5-3.5-3.5' stroke='%23F2EADB' stroke-width='1.6' stroke-linecap='round'/></g><path d='M77 148c-2-1-4-3-4-7 0-4 2-6 5-7 0-5 5-9 10-10 3-10 4-19 3-26-5-1-6-6-2-8-3-4-2-9 2-11-4-6-6-13-4-16 2-3 16-3 18 0 2 3 0 10-4 16 4 2 5 7 2 11 4 2 3 7-2 8-1 7 0 16 3 26 5 1 10 5 10 10 3 1 5 3 5 7 0 4-2 6-4 7H77z' fill='%23111829'/><path d='M78 145h36c2.5 0 3.5-2 3.5-4.5s-1.5-4-4-4.5H78.5c-2.5.5-4 2-4 4.5s1 4.5 3.5 4.5z' fill='%23111829' stroke='%23F2EADB' stroke-width='3.2' stroke-linejoin='round'/><path d='M79 136c0-5 4-8.5 8.5-9.5h17c4.5 1 8.5 4.5 8.5 9.5' fill='%23111829' stroke='%23F2EADB' stroke-width='3.2' stroke-linejoin='round'/><path d='M87.5 126.5c2-11 2.5-21 1.5-29.5h14c-1 8.5-.5 18.5 1.5 29.5' fill='%23111829' stroke='%23F2EADB' stroke-width='3.2' stroke-linejoin='round'/><rect x='82.5' y='90' width='27' height='6.8' rx='3.4' fill='%23111829' stroke='%23F2EADB' stroke-width='3.2'/><rect x='86' y='83' width='20' height='6.5' rx='3.2' fill='%23111829' stroke='%23F2EADB' stroke-width='3'/><path d='M87.5 83L81.5 69.5c-.8-2.2.8-4.5 3.3-4.5h22.4c2.5 0 4.1 2.3 3.3 4.5L104.5 83z' fill='%23111829' stroke='%23F2EADB' stroke-width='3.2' stroke-linejoin='round'/><rect x='81.5' y='55.5' width='29' height='4.8' rx='1.6' fill='%23111829' stroke='%23E6A94A' stroke-width='2.6'/><path d='M82.5 52.5L77 39l13 7.5L96 34l6 12.5L115 39l-5.5 13.5z' fill='%23111829' stroke='%23E6A94A' stroke-width='2.6' stroke-linejoin='round'/><path d='M74 34.5l3 3-3 3-3-3z' fill='%23E6A94A'/><path d='M96 27.5l3.3 3.3-3.3 3.3-3.3-3.3z' fill='%23E6A94A'/><path d='M118 34.5l3 3-3 3-3-3z' fill='%23E6A94A'/></svg>",
       "sizes": "192x192 512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
